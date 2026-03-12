@@ -1,0 +1,762 @@
+{
+  "rules": [
+    {
+      "antecedents": [
+        "Desolator",
+        "Satanic"
+      ],
+      "consequents": [
+        "Butterfly"
+      ],
+      "support": 0.010625,
+      "confidence": 0.5,
+      "lift": 5.633802816901409,
+      "leverage": 0.0087390625,
+      "conviction": 1.8225,
+      "score": 2.5878961267605636
+    },
+    {
+      "antecedents": [
+        "Boots of Travel",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.010625,
+      "confidence": 0.5666666666666668,
+      "lift": 5.461847389558234,
+      "leverage": 0.008679687500000002,
+      "conviction": 2.068269230769231,
+      "score": 2.563690878900217
+    },
+    {
+      "antecedents": [
+        "Butterfly"
+      ],
+      "consequents": [
+        "Desolator",
+        "Satanic"
+      ],
+      "support": 0.010625,
+      "confidence": 0.11971830985915495,
+      "lift": 5.633802816901409,
+      "leverage": 0.0087390625,
+      "conviction": 1.11186,
+      "score": 2.4027476197183097
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Boots of Travel"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.5161290322580645,
+      "lift": 4.974737660318694,
+      "leverage": 0.00798984375,
+      "conviction": 1.85225,
+      "score": 2.331958773804897
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Travel",
+        "Mekansm"
+      ],
+      "support": 0.010625,
+      "confidence": 0.10240963855421688,
+      "lift": 5.461847389558233,
+      "leverage": 0.008679687500000002,
+      "conviction": 1.0932046979865773,
+      "score": 2.326907317188216
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.016875,
+      "confidence": 0.5094339622641509,
+      "lift": 4.910206865196636,
+      "leverage": 0.013438281250000001,
+      "conviction": 1.8269711538461537,
+      "score": 2.302985050142515
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi",
+        "Daedalus"
+      ],
+      "consequents": [
+        "Monkey King Bar"
+      ],
+      "support": 0.0125,
+      "confidence": 0.4651162790697675,
+      "lift": 4.96124031007752,
+      "leverage": 0.00998046875,
+      "conviction": 1.6942934782608696,
+      "score": 2.2959603555780252
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.01625,
+      "confidence": 0.46428571428571425,
+      "lift": 4.761904761904761,
+      "leverage": 0.0128375,
+      "conviction": 1.6846666666666663,
+      "score": 2.2157642857142856
+    },
+    {
+      "antecedents": [
+        "Manta Style",
+        "Monkey King Bar"
+      ],
+      "consequents": [
+        "Eye of Skadi"
+      ],
+      "support": 0.01,
+      "confidence": 0.4444444444444445,
+      "lift": 4.772557792692021,
+      "leverage": 0.0079046875,
+      "conviction": 1.632375,
+      "score": 2.207593950410142
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.013125,
+      "confidence": 0.4883720930232558,
+      "lift": 4.707200896609694,
+      "leverage": 0.01033671875,
+      "conviction": 1.7517613636363636,
+      "score": 2.207193122914491
+    },
+    {
+      "antecedents": [
+        "Monkey King Bar",
+        "Daedalus"
+      ],
+      "consequents": [
+        "Eye of Skadi"
+      ],
+      "support": 0.0125,
+      "confidence": 0.43478260869565216,
+      "lift": 4.668806536329151,
+      "leverage": 0.00982265625,
+      "conviction": 1.6044711538461536,
+      "score": 2.1609045125249713
+    },
+    {
+      "antecedents": [
+        "Monkey King Bar"
+      ],
+      "consequents": [
+        "Eye of Skadi",
+        "Daedalus"
+      ],
+      "support": 0.0125,
+      "confidence": 0.13333333333333333,
+      "lift": 4.961240310077519,
+      "leverage": 0.00998046875,
+      "conviction": 1.1228365384615384,
+      "score": 2.1392797778771615
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Glimmer Cape"
+      ],
+      "support": 0.016875,
+      "confidence": 0.16265060240963858,
+      "lift": 4.910206865196636,
+      "leverage": 0.013438281250000001,
+      "conviction": 1.1546852517985613,
+      "score": 2.131721451981402
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves",
+        "Lotus Orb"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.016875,
+      "confidence": 0.4736842105263159,
+      "lift": 4.5382918373778764,
+      "leverage": 0.013156640625000002,
+      "conviction": 1.7016875000000005,
+      "score": 2.1309657481090456
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.016875,
+      "confidence": 0.4736842105263159,
+      "lift": 4.5382918373778764,
+      "leverage": 0.013156640625000002,
+      "conviction": 1.7016875000000005,
+      "score": 2.1309657481090456
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Boots of Travel"
+      ],
+      "support": 0.01,
+      "confidence": 0.0963855421686747,
+      "lift": 4.974737660318694,
+      "leverage": 0.00798984375,
+      "conviction": 1.0852249999999999,
+      "score": 2.12933322677808
+    },
+    {
+      "antecedents": [
+        "Desolator",
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Radiance"
+      ],
+      "support": 0.0125,
+      "confidence": 0.4255319148936171,
+      "lift": 4.600345025876941,
+      "leverage": 0.009782812500000002,
+      "conviction": 1.5797222222222222,
+      "score": 2.128269807041084
+    },
+    {
+      "antecedents": [
+        "Phase Boots",
+        "Guardian Greaves"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.47058823529411764,
+      "lift": 4.5357902197023385,
+      "leverage": 0.0077953125,
+      "conviction": 1.6929166666666666,
+      "score": 2.1267842251358373
+    },
+    {
+      "antecedents": [
+        "Satanic",
+        "Butterfly"
+      ],
+      "consequents": [
+        "Desolator"
+      ],
+      "support": 0.010625,
+      "confidence": 0.425,
+      "lift": 4.594594594594595,
+      "leverage": 0.0083125,
+      "conviction": 1.5782608695652174,
+      "score": 2.1252889247943596
+    },
+    {
+      "antecedents": [
+        "Phase Boots",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01,
+      "confidence": 0.47058823529411764,
+      "lift": 4.508629799225079,
+      "leverage": 0.00778203125,
+      "conviction": 1.691736111111111,
+      "score": 2.115802001389378
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.016875,
+      "confidence": 0.4655172413793104,
+      "lift": 4.486913169921064,
+      "leverage": 0.013114062500000002,
+      "conviction": 1.6768548387096776,
+      "score": 2.1054809242531864
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.01375,
+      "confidence": 0.44,
+      "lift": 4.512820512820513,
+      "leverage": 0.010703125,
+      "conviction": 1.6116071428571426,
+      "score": 2.101038919413919
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.016875,
+      "confidence": 0.4655172413793104,
+      "lift": 4.460045426388603,
+      "leverage": 0.013091406250000001,
+      "conviction": 1.6756854838709678,
+      "score": 2.0946168913563312
+    },
+    {
+      "antecedents": [
+        "Pipe of Insight",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01625,
+      "confidence": 0.46428571428571425,
+      "lift": 4.448246364414029,
+      "leverage": 0.012596875,
+      "conviction": 1.671833333333333,
+      "score": 2.0890175933846593
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01625,
+      "confidence": 0.46428571428571425,
+      "lift": 4.448246364414029,
+      "leverage": 0.012596875,
+      "conviction": 1.671833333333333,
+      "score": 2.0890175933846593
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi",
+        "Radiance"
+      ],
+      "consequents": [
+        "Desolator"
+      ],
+      "support": 0.0125,
+      "confidence": 0.4166666666666667,
+      "lift": 4.504504504504505,
+      "leverage": 0.009725000000000001,
+      "conviction": 1.5557142857142858,
+      "score": 2.0848732303732307
+    },
+    {
+      "antecedents": [
+        "Satanic",
+        "Mjollnir"
+      ],
+      "consequents": [
+        "Monkey King Bar"
+      ],
+      "support": 0.01,
+      "confidence": 0.42105263157894735,
+      "lift": 4.491228070175438,
+      "leverage": 0.0077734375,
+      "conviction": 1.565340909090909,
+      "score": 2.0813411084529507
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi",
+        "Butterfly"
+      ],
+      "consequents": [
+        "Monkey King Bar"
+      ],
+      "support": 0.01,
+      "confidence": 0.42105263157894735,
+      "lift": 4.491228070175438,
+      "leverage": 0.0077734375,
+      "conviction": 1.565340909090909,
+      "score": 2.0813411084529507
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Boots of Bearing"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.014375,
+      "confidence": 0.46,
+      "lift": 4.433734939759036,
+      "leverage": 0.0111328125,
+      "conviction": 1.659722222222222,
+      "score": 2.080341198125837
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.014375,
+      "confidence": 0.46,
+      "lift": 4.433734939759036,
+      "leverage": 0.0111328125,
+      "conviction": 1.659722222222222,
+      "score": 2.080341198125837
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Spirit Vessel",
+        "Solar Crest"
+      ],
+      "support": 0.01625,
+      "confidence": 0.16666666666666666,
+      "lift": 4.761904761904761,
+      "leverage": 0.0128375,
+      "conviction": 1.158,
+      "score": 2.0738119047619046
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.018125,
+      "confidence": 0.4603174603174603,
+      "lift": 4.410227164718183,
+      "leverage": 0.014015234374999998,
+      "conviction": 1.6595404411764703,
+      "score": 2.0717651481001584
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Manta Style",
+        "Monkey King Bar"
+      ],
+      "support": 0.01,
+      "confidence": 0.10738255033557047,
+      "lift": 4.772557792692021,
+      "leverage": 0.0079046875,
+      "conviction": 1.095093984962406,
+      "score": 2.0527472806737204
+    },
+    {
+      "antecedents": [
+        "Power Treads",
+        "Guardian Greaves"
+      ],
+      "consequents": [
+        "Spirit Vessel"
+      ],
+      "support": 0.01,
+      "confidence": 0.5333333333333333,
+      "lift": 4.224422442244224,
+      "leverage": 0.007632812500000001,
+      "conviction": 1.8723214285714287,
+      "score": 2.0390011197548326
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Mekansm"
+      ],
+      "support": 0.013125,
+      "confidence": 0.12650602409638553,
+      "lift": 4.707200896609694,
+      "leverage": 0.01033671875,
+      "conviction": 1.1140603448275863,
+      "score": 2.0348632003555522
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing"
+      ],
+      "support": 0.014375,
+      "confidence": 0.4107142857142857,
+      "lift": 4.3809523809523805,
+      "leverage": 0.01109375,
+      "conviction": 1.5378787878787878,
+      "score": 2.032258116883117
+    },
+    {
+      "antecedents": [
+        "Boots of Travel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.010625,
+      "confidence": 0.425,
+      "lift": 4.358974358974359,
+      "leverage": 0.0081875,
+      "conviction": 1.5695652173913044,
+      "score": 2.0301712653288737
+    },
+    {
+      "antecedents": [
+        "Pipe of Insight",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01625,
+      "confidence": 0.4482758620689656,
+      "lift": 4.320731200664729,
+      "leverage": 0.012489062500000002,
+      "conviction": 1.624453125,
+      "score": 2.0284705513865813
+    },
+    {
+      "antecedents": [
+        "Solar Crest",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.016875,
+      "confidence": 0.45000000000000007,
+      "lift": 4.311377245508983,
+      "leverage": 0.012960937500000002,
+      "conviction": 1.6284090909090911,
+      "score": 2.0257668072945023
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Monkey King Bar",
+        "Daedalus"
+      ],
+      "support": 0.0125,
+      "confidence": 0.1342281879194631,
+      "lift": 4.668806536329151,
+      "leverage": 0.00982265625,
+      "conviction": 1.1218313953488372,
+      "score": 2.022474210442383
+    },
+    {
+      "antecedents": [
+        "Radiance"
+      ],
+      "consequents": [
+        "Desolator",
+        "Eye of Skadi"
+      ],
+      "support": 0.0125,
+      "confidence": 0.13513513513513514,
+      "lift": 4.600345025876941,
+      "leverage": 0.009782812500000002,
+      "conviction": 1.1222851562499998,
+      "score": 1.9954070665163173
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01625,
+      "confidence": 0.44067796610169496,
+      "lift": 4.247498468450072,
+      "leverage": 0.01242421875,
+      "conviction": 1.6023863636363638,
+      "score": 1.9946914135741736
+    },
+    {
+      "antecedents": [
+        "Pipe of Insight",
+        "Boots of Bearing"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01375,
+      "confidence": 0.44,
+      "lift": 4.240963855421687,
+      "leverage": 0.0105078125,
+      "conviction": 1.6004464285714284,
+      "score": 1.9911801850258177
+    },
+    {
+      "antecedents": [
+        "Desolator"
+      ],
+      "consequents": [
+        "Satanic",
+        "Butterfly"
+      ],
+      "support": 0.010625,
+      "confidence": 0.11486486486486487,
+      "lift": 4.594594594594595,
+      "leverage": 0.0083125,
+      "conviction": 1.1015267175572518,
+      "score": 1.9845749690530226
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Guardian Greaves",
+        "Lotus Orb"
+      ],
+      "support": 0.016875,
+      "confidence": 0.16167664670658685,
+      "lift": 4.538291837377877,
+      "leverage": 0.013156640625000002,
+      "conviction": 1.1503616071428573,
+      "score": 1.9822308896774128
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Solar Crest"
+      ],
+      "support": 0.016875,
+      "confidence": 0.16167664670658685,
+      "lift": 4.538291837377877,
+      "leverage": 0.013156640625000002,
+      "conviction": 1.1503616071428573,
+      "score": 1.9822308896774128
+    },
+    {
+      "antecedents": [
+        "Manta Style",
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Monkey King Bar"
+      ],
+      "support": 0.01,
+      "confidence": 0.39999999999999997,
+      "lift": 4.266666666666667,
+      "leverage": 0.00765625,
+      "conviction": 1.5104166666666665,
+      "score": 1.9797083333333334
+    },
+    {
+      "antecedents": [
+        "Boots of Travel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing"
+      ],
+      "support": 0.01,
+      "confidence": 0.39999999999999997,
+      "lift": 4.266666666666667,
+      "leverage": 0.00765625,
+      "conviction": 1.5104166666666665,
+      "score": 1.9797083333333334
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.015,
+      "confidence": 0.41379310344827586,
+      "lift": 4.244031830238726,
+      "leverage": 0.011465625,
+      "conviction": 1.5395588235294115,
+      "score": 1.9787065454829145
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Guardian Greaves"
+      ],
+      "support": 0.01375,
+      "confidence": 0.44,
+      "lift": 4.190476190476191,
+      "leverage": 0.01046875,
+      "conviction": 1.5982142857142856,
+      "score": 1.9707619047619052
+    }
+  ],
+  "_meta": {
+    "iteration": 3,
+    "dataset": "Dataset A",
+    "timestamp": "2026-03-11T23:30:44.254577",
+    "total_transactions": 1600,
+    "n_rules": 1242,
+    "n_itemsets": 530
+  }
+}

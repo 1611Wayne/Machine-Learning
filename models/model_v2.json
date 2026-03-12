@@ -1,0 +1,748 @@
+{
+  "rules": [
+    {
+      "antecedents": [
+        "Boots of Travel",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.6086956521739131,
+      "lift": 7.541362062331667,
+      "leverage": 0.008673979591836734,
+      "conviction": 2.3492857142857146,
+      "score": 3.4360820920134123
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Travel",
+        "Mekansm"
+      ],
+      "support": 0.01,
+      "confidence": 0.12389380530973453,
+      "lift": 7.541362062331667,
+      "leverage": 0.008673979591836734,
+      "conviction": 1.1226623376623377,
+      "score": 3.1679792002918212
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.5,
+      "lift": 6.422018348623853,
+      "leverage": 0.00904591836734694,
+      "conviction": 1.8442857142857143,
+      "score": 2.90537876802097
+    },
+    {
+      "antecedents": [
+        "Boots of Travel",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.01,
+      "confidence": 0.5,
+      "lift": 6.422018348623853,
+      "leverage": 0.008442857142857143,
+      "conviction": 1.8442857142857143,
+      "score": 2.9052359108781127
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.5161290322580645,
+      "lift": 6.394518983728233,
+      "leverage": 0.009641326530612246,
+      "conviction": 1.8998571428571427,
+      "score": 2.904917731740141
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.013571428571428571,
+      "confidence": 0.5,
+      "lift": 6.1946902654867255,
+      "leverage": 0.01138061224489796,
+      "conviction": 1.8385714285714285,
+      "score": 2.814447534766119
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.5,
+      "lift": 6.1946902654867255,
+      "leverage": 0.01018265306122449,
+      "conviction": 1.8385714285714285,
+      "score": 2.8141618204804044
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.5,
+      "lift": 6.1946902654867255,
+      "leverage": 0.01018265306122449,
+      "conviction": 1.8385714285714285,
+      "score": 2.8141618204804044
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Spirit Vessel",
+        "Solar Crest"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.13761467889908258,
+      "lift": 6.422018348623854,
+      "leverage": 0.00904591836734694,
+      "conviction": 1.134726443768997,
+      "score": 2.7257072446390236
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Boots of Travel",
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.12844036697247707,
+      "lift": 6.422018348623854,
+      "leverage": 0.008442857142857143,
+      "conviction": 1.124421052631579,
+      "score": 2.721781554804443
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape",
+        "Mekansm"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.1415929203539823,
+      "lift": 6.394518983728234,
+      "leverage": 0.009641326530612246,
+      "conviction": 1.1391531664212076,
+      "score": 2.7164865005253236
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "support": 0.013571428571428571,
+      "confidence": 0.168141592920354,
+      "lift": 6.194690265486726,
+      "leverage": 0.01138061224489796,
+      "conviction": 1.1694984802431612,
+      "score": 2.6479827178093984
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Glimmer Cape"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.1504424778761062,
+      "lift": 6.194690265486726,
+      "leverage": 0.01018265306122449,
+      "conviction": 1.1484970238095238,
+      "score": 2.640287123367046
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Boots of Bearing",
+        "Solar Crest"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.1504424778761062,
+      "lift": 6.194690265486726,
+      "leverage": 0.01018265306122449,
+      "conviction": 1.1484970238095238,
+      "score": 2.640287123367046
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.45454545454545453,
+      "lift": 5.631536604987932,
+      "leverage": 0.00881173469387755,
+      "conviction": 1.685357142857143,
+      "score": 2.559656849787381
+    },
+    {
+      "antecedents": [
+        "Hood of Defiance"
+      ],
+      "consequents": [
+        "Assault Cuirass"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.25862068965517243,
+      "lift": 5.839822024471636,
+      "leverage": 0.008879591836734695,
+      "conviction": 1.2891029900332225,
+      "score": 2.5445681728313856
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves",
+        "Lotus Orb"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01,
+      "confidence": 0.4516129032258065,
+      "lift": 5.595204110762205,
+      "leverage": 0.008212755102040817,
+      "conviction": 1.676344537815126,
+      "score": 2.543199969054136
+    },
+    {
+      "antecedents": [
+        "Assault Cuirass"
+      ],
+      "consequents": [
+        "Hood of Defiance"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.24193548387096775,
+      "lift": 5.839822024471636,
+      "leverage": 0.008879591836734695,
+      "conviction": 1.2644984802431611,
+      "score": 2.537102160117118
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape",
+        "Lotus Orb"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.013571428571428571,
+      "confidence": 0.4418604651162791,
+      "lift": 5.4743774439185025,
+      "leverage": 0.01109234693877551,
+      "conviction": 1.6470535714285715,
+      "score": 2.4897287599594273
+    },
+    {
+      "antecedents": [
+        "Hood of Defiance"
+      ],
+      "consequents": [
+        "Heart of Tarrasque"
+      ],
+      "support": 0.01,
+      "confidence": 0.2413793103448276,
+      "lift": 5.6321839080459775,
+      "leverage": 0.008224489795918367,
+      "conviction": 1.2616883116883117,
+      "score": 2.4534561874906706
+    },
+    {
+      "antecedents": [
+        "Heart of Tarrasque"
+      ],
+      "consequents": [
+        "Hood of Defiance"
+      ],
+      "support": 0.01,
+      "confidence": 0.23333333333333334,
+      "lift": 5.6321839080459775,
+      "leverage": 0.008224489795918367,
+      "conviction": 1.2503105590062114,
+      "score": 2.449904619119012
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Lotus Orb",
+        "Mekansm"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.13274336283185842,
+      "lift": 5.631536604987932,
+      "leverage": 0.00881173469387755,
+      "conviction": 1.1258819241982507,
+      "score": 2.407168700407413
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Guardian Greaves",
+        "Lotus Orb"
+      ],
+      "support": 0.01,
+      "confidence": 0.12389380530973453,
+      "lift": 5.595204110762205,
+      "leverage": 0.008212755102040817,
+      "conviction": 1.116139971139971,
+      "score": 2.388863783011799
+    },
+    {
+      "antecedents": [
+        "Solar Crest",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.4210526315789474,
+      "lift": 5.216581276199348,
+      "leverage": 0.009237755102040817,
+      "conviction": 1.5878571428571429,
+      "score": 2.3740197285248525
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape",
+        "Lotus Orb"
+      ],
+      "support": 0.013571428571428571,
+      "confidence": 0.168141592920354,
+      "lift": 5.4743774439185025,
+      "leverage": 0.01109234693877551,
+      "conviction": 1.1652051671732524,
+      "score": 2.359428257875118
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Boots of Bearing"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.3953488372093023,
+      "lift": 5.172788524233862,
+      "leverage": 0.009795408163265306,
+      "conviction": 1.5274450549450551,
+      "score": 2.3428931377794124
+    },
+    {
+      "antecedents": [
+        "Octarine Core"
+      ],
+      "consequents": [
+        "Refresher Orb"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.2380952380952381,
+      "lift": 5.291005291005291,
+      "leverage": 0.008689285714285715,
+      "conviction": 1.2534375,
+      "score": 2.3153172949735454
+    },
+    {
+      "antecedents": [
+        "Refresher Orb"
+      ],
+      "consequents": [
+        "Octarine Core"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.2380952380952381,
+      "lift": 5.291005291005291,
+      "leverage": 0.008689285714285715,
+      "conviction": 1.2534375,
+      "score": 2.3153172949735454
+    },
+    {
+      "antecedents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.39473684210526316,
+      "lift": 5.0700144857556735,
+      "leverage": 0.008601020408163264,
+      "conviction": 1.5235403726708074,
+      "score": 2.3009237413437864
+    },
+    {
+      "antecedents": [
+        "Assault Cuirass"
+      ],
+      "consequents": [
+        "Vanguard"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.24193548387096775,
+      "lift": 5.2109181141439205,
+      "leverage": 0.008658163265306123,
+      "conviction": 1.25790273556231,
+      "score": 2.284881021517947
+    },
+    {
+      "antecedents": [
+        "Vanguard"
+      ],
+      "consequents": [
+        "Assault Cuirass"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.23076923076923075,
+      "lift": 5.2109181141439205,
+      "leverage": 0.008658163265306123,
+      "conviction": 1.2424285714285714,
+      "score": 2.2799837291740523
+    },
+    {
+      "antecedents": [
+        "Kaya"
+      ],
+      "consequents": [
+        "Scythe of Vyse"
+      ],
+      "support": 0.01,
+      "confidence": 0.22950819672131148,
+      "lift": 5.18244315177155,
+      "leverage": 0.008070408163265307,
+      "conviction": 1.2403951367781156,
+      "score": 2.267869233402825
+    },
+    {
+      "antecedents": [
+        "Scythe of Vyse"
+      ],
+      "consequents": [
+        "Kaya"
+      ],
+      "support": 0.01,
+      "confidence": 0.22580645161290325,
+      "lift": 5.18244315177155,
+      "leverage": 0.008070408163265307,
+      "conviction": 1.2353869047619048,
+      "score": 2.2662578866686816
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01,
+      "confidence": 0.39999999999999997,
+      "lift": 4.95575221238938,
+      "leverage": 0.007982142857142858,
+      "conviction": 1.5321428571428568,
+      "score": 2.257515170670038
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest",
+        "Mekansm"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.1415929203539823,
+      "lift": 5.216581276199348,
+      "leverage": 0.009237755102040817,
+      "conviction": 1.1333284241531665,
+      "score": 2.2447289432869653
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing"
+      ],
+      "consequents": [
+        "Glimmer Cape",
+        "Solar Crest"
+      ],
+      "support": 0.012142857142857143,
+      "confidence": 0.1588785046728972,
+      "lift": 5.172788524233861,
+      "leverage": 0.009795408163265306,
+      "conviction": 1.1523730158730159,
+      "score": 2.234444834111286
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Mekansm"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.39473684210526316,
+      "lift": 4.890544946436889,
+      "leverage": 0.008523469387755103,
+      "conviction": 1.5188198757763975,
+      "score": 2.2286638759268316
+    },
+    {
+      "antecedents": [
+        "Scythe of Vyse"
+      ],
+      "consequents": [
+        "Refresher Orb"
+      ],
+      "support": 0.01,
+      "confidence": 0.22580645161290325,
+      "lift": 5.017921146953405,
+      "leverage": 0.008007142857142859,
+      "conviction": 1.2335416666666668,
+      "score": 2.2002645609319
+    },
+    {
+      "antecedents": [
+        "Refresher Orb"
+      ],
+      "consequents": [
+        "Scythe of Vyse"
+      ],
+      "support": 0.01,
+      "confidence": 0.22222222222222224,
+      "lift": 5.017921146953405,
+      "leverage": 0.008007142857142859,
+      "conviction": 1.2287755102040816,
+      "score": 2.1987126764684373
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves",
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.3888888888888889,
+      "lift": 4.818092428711898,
+      "leverage": 0.007924489795918368,
+      "conviction": 1.5042857142857142,
+      "score": 2.196332209579997
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Lotus Orb",
+        "Solar Crest"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.13761467889908258,
+      "lift": 5.070014485755674,
+      "leverage": 0.008601020408163264,
+      "conviction": 1.128100303951368,
+      "score": 2.184243085509989
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape",
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.37209302325581395,
+      "lift": 4.7791764454875185,
+      "leverage": 0.009037244897959183,
+      "conviction": 1.4685978835978837,
+      "score": 2.172443987817254
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.030714285714285715,
+      "confidence": 0.38053097345132747,
+      "lift": 4.714543033910252,
+      "leverage": 0.02419948979591837,
+      "conviction": 1.4839897959183674,
+      "score": 2.154518342334193
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.030714285714285715,
+      "confidence": 0.38053097345132747,
+      "lift": 4.714543033910252,
+      "leverage": 0.02419948979591837,
+      "conviction": 1.4839897959183674,
+      "score": 2.154518342334193
+    },
+    {
+      "antecedents": [
+        "Spirit Vessel",
+        "Lotus Orb"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.01,
+      "confidence": 0.368421052631579,
+      "lift": 4.732013520038629,
+      "leverage": 0.007886734693877552,
+      "conviction": 1.460059523809524,
+      "score": 2.151337676185878
+    },
+    {
+      "antecedents": [
+        "Pipe of Insight",
+        "Lotus Orb"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.013571428571428571,
+      "confidence": 0.38,
+      "lift": 4.707964601769912,
+      "leverage": 0.010688775510204081,
+      "conviction": 1.4827188940092166,
+      "score": 2.148172015823172
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Guardian Greaves",
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.12389380530973453,
+      "lift": 4.955752212389381,
+      "leverage": 0.007982142857142858,
+      "conviction": 1.1128787878787878,
+      "score": 2.1327569053365516
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Spirit Vessel",
+        "Mekansm"
+      ],
+      "support": 0.010714285714285714,
+      "confidence": 0.13274336283185842,
+      "lift": 4.890544946436889,
+      "leverage": 0.008523469387755103,
+      "conviction": 1.1217638483965013,
+      "score": 2.1103602294068207
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Guardian Greaves",
+        "Glimmer Cape"
+      ],
+      "support": 0.01,
+      "confidence": 0.12389380530973453,
+      "lift": 4.818092428711898,
+      "leverage": 0.007924489795918368,
+      "conviction": 1.112063492063492,
+      "score": 2.077611462284029
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Glimmer Cape",
+        "Solar Crest"
+      ],
+      "support": 0.011428571428571429,
+      "confidence": 0.14678899082568805,
+      "lift": 4.779176445487518,
+      "leverage": 0.009037244897959183,
+      "conviction": 1.1360445468509985,
+      "score": 2.071597444413528
+    }
+  ],
+  "_meta": {
+    "iteration": 2,
+    "dataset": "Dataset A",
+    "timestamp": "2026-03-11T23:30:31.832693",
+    "total_transactions": 1400,
+    "n_rules": 1026,
+    "n_itemsets": 546
+  }
+}

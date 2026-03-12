@@ -1,0 +1,712 @@
+{
+  "rules": [
+    {
+      "antecedents": [
+        "Witch Blade"
+      ],
+      "consequents": [
+        "Octarine Core"
+      ],
+      "support": 0.01125,
+      "confidence": 0.23893805309734514,
+      "lift": 4.66220591409454,
+      "leverage": 0.008836979166666667,
+      "conviction": 1.2466133720930233,
+      "score": 2.063475118776322
+    },
+    {
+      "antecedents": [
+        "Octarine Core"
+      ],
+      "consequents": [
+        "Witch Blade"
+      ],
+      "support": 0.01125,
+      "confidence": 0.21951219512195122,
+      "lift": 4.66220591409454,
+      "leverage": 0.008836979166666667,
+      "conviction": 1.2209244791666667,
+      "score": 2.055078472091068
+    },
+    {
+      "antecedents": [
+        "Boots of Bearing"
+      ],
+      "consequents": [
+        "Force Staff"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.2380952380952381,
+      "lift": 4.571428571428571,
+      "leverage": 0.008138020833333332,
+      "conviction": 1.244140625,
+      "score": 2.026497395833333
+    },
+    {
+      "antecedents": [
+        "Desolator"
+      ],
+      "consequents": [
+        "Butterfly"
+      ],
+      "support": 0.01125,
+      "confidence": 0.23275862068965517,
+      "lift": 4.541631623212784,
+      "leverage": 0.008772916666666667,
+      "conviction": 1.236573033707865,
+      "score": 2.012387538862797
+    },
+    {
+      "antecedents": [
+        "Force Staff"
+      ],
+      "consequents": [
+        "Boots of Bearing"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.19999999999999998,
+      "lift": 4.571428571428571,
+      "leverage": 0.008138020833333332,
+      "conviction": 1.1953125,
+      "score": 2.010186011904762
+    },
+    {
+      "antecedents": [
+        "Butterfly"
+      ],
+      "consequents": [
+        "Desolator"
+      ],
+      "support": 0.01125,
+      "confidence": 0.21951219512195122,
+      "lift": 4.541631623212784,
+      "leverage": 0.008772916666666667,
+      "conviction": 1.2193229166666666,
+      "score": 2.006688599488366
+    },
+    {
+      "antecedents": [
+        "Dust of Appearance"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01125,
+      "confidence": 0.23893805309734514,
+      "lift": 4.4111640571817565,
+      "leverage": 0.008699652777777778,
+      "conviction": 1.2427810077519381,
+      "score": 1.9626751395771003
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Dust of Appearance"
+      ],
+      "support": 0.01125,
+      "confidence": 0.20769230769230768,
+      "lift": 4.4111640571817565,
+      "leverage": 0.008699652777777778,
+      "conviction": 1.202710355987055,
+      "score": 1.9492943507791007
+    },
+    {
+      "antecedents": [
+        "Assault Cuirass"
+      ],
+      "consequents": [
+        "Vanguard"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.22522522522522523,
+      "lift": 4.3591979075850045,
+      "leverage": 0.008027083333333332,
+      "conviction": 1.2240116279069768,
+      "score": 1.9357312267256006
+    },
+    {
+      "antecedents": [
+        "Manta Style"
+      ],
+      "consequents": [
+        "Eye of Skadi"
+      ],
+      "support": 0.01125,
+      "confidence": 0.23478260869565215,
+      "lift": 4.334448160535117,
+      "leverage": 0.008654513888888889,
+      "conviction": 1.2360321969696968,
+      "score": 1.9300672665197123
+    },
+    {
+      "antecedents": [
+        "Vanguard"
+      ],
+      "consequents": [
+        "Assault Cuirass"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.20161290322580644,
+      "lift": 4.3591979075850045,
+      "leverage": 0.008027083333333332,
+      "conviction": 1.1945959595959597,
+      "score": 1.9257059632946731
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Manta Style"
+      ],
+      "support": 0.01125,
+      "confidence": 0.20769230769230768,
+      "lift": 4.334448160535117,
+      "leverage": 0.008654513888888889,
+      "conviction": 1.2016585760517797,
+      "score": 1.9185028141269174
+    },
+    {
+      "antecedents": [
+        "Heart of Tarrasque"
+      ],
+      "consequents": [
+        "Vanguard"
+      ],
+      "support": 0.01,
+      "confidence": 0.22222222222222224,
+      "lift": 4.301075268817205,
+      "leverage": 0.007675,
+      "conviction": 1.2192857142857143,
+      "score": 1.91102534562212
+    },
+    {
+      "antecedents": [
+        "Dust of Appearance"
+      ],
+      "consequents": [
+        "Mekansm"
+      ],
+      "support": 0.01,
+      "confidence": 0.21238938053097348,
+      "lift": 4.283483304826356,
+      "leverage": 0.007665451388888889,
+      "conviction": 1.2067088014981273,
+      "score": 1.8997810162396471
+    },
+    {
+      "antecedents": [
+        "Vanguard"
+      ],
+      "consequents": [
+        "Heart of Tarrasque"
+      ],
+      "support": 0.01,
+      "confidence": 0.1935483870967742,
+      "lift": 4.301075268817204,
+      "leverage": 0.007675,
+      "conviction": 1.1842,
+      "score": 1.898914623655914
+    },
+    {
+      "antecedents": [
+        "Mekansm"
+      ],
+      "consequents": [
+        "Dust of Appearance"
+      ],
+      "support": 0.01,
+      "confidence": 0.20168067226890757,
+      "lift": 4.283483304826356,
+      "leverage": 0.007665451388888889,
+      "conviction": 1.1936535087719298,
+      "score": 1.8952628744884077
+    },
+    {
+      "antecedents": [
+        "Dust of Appearance"
+      ],
+      "consequents": [
+        "Glimmer Cape"
+      ],
+      "support": 0.01,
+      "confidence": 0.21238938053097348,
+      "lift": 4.212681927887077,
+      "leverage": 0.007626215277777779,
+      "conviction": 1.2056507490636703,
+      "score": 1.87135466022049
+    },
+    {
+      "antecedents": [
+        "Glimmer Cape"
+      ],
+      "consequents": [
+        "Dust of Appearance"
+      ],
+      "support": 0.01,
+      "confidence": 0.19834710743801653,
+      "lift": 4.212681927887077,
+      "leverage": 0.007626215277777779,
+      "conviction": 1.1886898625429554,
+      "score": 1.8654458896405315
+    },
+    {
+      "antecedents": [
+        "Radiance"
+      ],
+      "consequents": [
+        "Eye of Skadi"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.21929824561403508,
+      "lift": 4.048582995951417,
+      "leverage": 0.00784375,
+      "conviction": 1.2115168539325842,
+      "score": 1.8084576907913694
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Radiance"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.1923076923076923,
+      "lift": 4.048582995951417,
+      "leverage": 0.00784375,
+      "conviction": 1.1792857142857143,
+      "score": 1.7971374108347795
+    },
+    {
+      "antecedents": [
+        "Overwhelming Blink"
+      ],
+      "consequents": [
+        "Helm of the Dominator"
+      ],
+      "support": 0.01125,
+      "confidence": 0.21774193548387097,
+      "lift": 3.9589442815249267,
+      "leverage": 0.008408333333333334,
+      "conviction": 1.208041237113402,
+      "score": 1.7719544169664725
+    },
+    {
+      "antecedents": [
+        "Helm of the Dominator"
+      ],
+      "consequents": [
+        "Overwhelming Blink"
+      ],
+      "support": 0.01125,
+      "confidence": 0.20454545454545453,
+      "lift": 3.9589442815249263,
+      "leverage": 0.008408333333333334,
+      "conviction": 1.1921904761904762,
+      "score": 1.7664103965926545
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves"
+      ],
+      "consequents": [
+        "Force Staff"
+      ],
+      "support": 0.01,
+      "confidence": 0.20168067226890757,
+      "lift": 3.872268907563025,
+      "leverage": 0.007417534722222223,
+      "conviction": 1.1873903508771928,
+      "score": 1.7301507997936019
+    },
+    {
+      "antecedents": [
+        "Force Staff"
+      ],
+      "consequents": [
+        "Guardian Greaves"
+      ],
+      "support": 0.01,
+      "confidence": 0.192,
+      "lift": 3.872268907563025,
+      "leverage": 0.007417534722222223,
+      "conviction": 1.1762582508250825,
+      "score": 1.7261333881077185
+    },
+    {
+      "antecedents": [
+        "Kaya"
+      ],
+      "consequents": [
+        "Scythe of Vyse"
+      ],
+      "support": 0.010833333333333334,
+      "confidence": 0.208,
+      "lift": 3.753383458646616,
+      "leverage": 0.007947048611111111,
+      "conviction": 1.1926557239057238,
+      "score": 1.6851856225158857
+    },
+    {
+      "antecedents": [
+        "Scythe of Vyse"
+      ],
+      "consequents": [
+        "Kaya"
+      ],
+      "support": 0.010833333333333334,
+      "confidence": 0.19548872180451127,
+      "lift": 3.753383458646616,
+      "leverage": 0.007947048611111111,
+      "conviction": 1.1782515576323986,
+      "score": 1.6799918224299064
+    },
+    {
+      "antecedents": [
+        "Octarine Core"
+      ],
+      "consequents": [
+        "Refresher Orb"
+      ],
+      "support": 0.01,
+      "confidence": 0.1951219512195122,
+      "lift": 3.746341463414634,
+      "leverage": 0.007330729166666667,
+      "conviction": 1.1777146464646464,
+      "score": 1.676844635378172
+    },
+    {
+      "antecedents": [
+        "Refresher Orb"
+      ],
+      "consequents": [
+        "Octarine Core"
+      ],
+      "support": 0.01,
+      "confidence": 0.192,
+      "lift": 3.7463414634146344,
+      "leverage": 0.007330729166666667,
+      "conviction": 1.1741955445544554,
+      "score": 1.6755561398212995
+    },
+    {
+      "antecedents": [
+        "Yasha"
+      ],
+      "consequents": [
+        "Eye of Skadi"
+      ],
+      "support": 0.01,
+      "confidence": 0.20168067226890757,
+      "lift": 3.7233354880413705,
+      "leverage": 0.007314236111111112,
+      "conviction": 1.1847807017543859,
+      "score": 1.6703164670726591
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves"
+      ],
+      "consequents": [
+        "Solar Crest"
+      ],
+      "support": 0.01,
+      "confidence": 0.20168067226890757,
+      "lift": 3.7233354880413705,
+      "leverage": 0.007314236111111112,
+      "conviction": 1.1847807017543859,
+      "score": 1.6703164670726591
+    },
+    {
+      "antecedents": [
+        "Solar Crest"
+      ],
+      "consequents": [
+        "Guardian Greaves"
+      ],
+      "support": 0.01,
+      "confidence": 0.18461538461538463,
+      "lift": 3.7233354880413705,
+      "leverage": 0.007314236111111112,
+      "conviction": 1.1656053459119498,
+      "score": 1.6632793451923584
+    },
+    {
+      "antecedents": [
+        "Eye of Skadi"
+      ],
+      "consequents": [
+        "Yasha"
+      ],
+      "support": 0.01,
+      "confidence": 0.18461538461538463,
+      "lift": 3.7233354880413705,
+      "leverage": 0.007314236111111112,
+      "conviction": 1.1656053459119498,
+      "score": 1.6632793451923584
+    },
+    {
+      "antecedents": [
+        "Refresher Orb"
+      ],
+      "consequents": [
+        "Scythe of Vyse"
+      ],
+      "support": 0.01,
+      "confidence": 0.192,
+      "lift": 3.4646616541353383,
+      "leverage": 0.007113715277777778,
+      "conviction": 1.1690387788778878,
+      "score": 1.5623685395419242
+    },
+    {
+      "antecedents": [
+        "Scythe of Vyse"
+      ],
+      "consequents": [
+        "Refresher Orb"
+      ],
+      "support": 0.01,
+      "confidence": 0.18045112781954886,
+      "lift": 3.464661654135338,
+      "leverage": 0.007113715277777778,
+      "conviction": 1.1566322629969419,
+      "score": 1.5576632262996941
+    },
+    {
+      "antecedents": [
+        "Holy Locket"
+      ],
+      "consequents": [
+        "Crimson Guard"
+      ],
+      "support": 0.015,
+      "confidence": 0.30769230769230765,
+      "lift": 2.58203335126412,
+      "leverage": 0.009190625,
+      "conviction": 1.272314814814815,
+      "score": 1.2553525142948216
+    },
+    {
+      "antecedents": [
+        "Dust of Appearance"
+      ],
+      "consequents": [
+        "Hurricane Pike"
+      ],
+      "support": 0.012083333333333333,
+      "confidence": 0.25663716814159293,
+      "lift": 2.4936405001612267,
+      "leverage": 0.0072376736111111105,
+      "conviction": 1.2067906746031745,
+      "score": 1.197543084633953
+    },
+    {
+      "antecedents": [
+        "Diffusal Blade"
+      ],
+      "consequents": [
+        "Daedalus"
+      ],
+      "support": 0.01125,
+      "confidence": 0.2523364485981308,
+      "lift": 2.49221183800623,
+      "leverage": 0.006735937499999999,
+      "conviction": 1.2020781249999999,
+      "score": 1.1950434822819311
+    },
+    {
+      "antecedents": [
+        "Crimson Guard"
+      ],
+      "consequents": [
+        "Holy Locket"
+      ],
+      "support": 0.015,
+      "confidence": 0.12587412587412586,
+      "lift": 2.58203335126412,
+      "leverage": 0.009190625,
+      "conviction": 1.08823,
+      "score": 1.1823985782678856
+    },
+    {
+      "antecedents": [
+        "Hurricane Pike"
+      ],
+      "consequents": [
+        "Dust of Appearance"
+      ],
+      "support": 0.012083333333333333,
+      "confidence": 0.11740890688259109,
+      "lift": 2.4936405001612267,
+      "leverage": 0.0072376736111111105,
+      "conviction": 1.0796808103975535,
+      "score": 1.1430636198356903
+    },
+    {
+      "antecedents": [
+        "Satanic"
+      ],
+      "consequents": [
+        "Nullifier"
+      ],
+      "support": 0.011666666666666667,
+      "confidence": 0.2434782608695652,
+      "lift": 2.365780672416828,
+      "leverage": 0.006735243055555556,
+      "conviction": 1.1857998084291186,
+      "score": 1.140269061403846
+    },
+    {
+      "antecedents": [
+        "Daedalus"
+      ],
+      "consequents": [
+        "Diffusal Blade"
+      ],
+      "support": 0.01125,
+      "confidence": 0.1111111111111111,
+      "lift": 2.4922118380062304,
+      "leverage": 0.006735937499999999,
+      "conviction": 1.07484375,
+      "score": 1.1399524435358257
+    },
+    {
+      "antecedents": [
+        "Guardian Greaves"
+      ],
+      "consequents": [
+        "Crimson Guard"
+      ],
+      "support": 0.01375,
+      "confidence": 0.2773109243697479,
+      "lift": 2.3270846800258567,
+      "leverage": 0.007841319444444444,
+      "conviction": 1.218827519379845,
+      "score": 1.1386599012592518
+    },
+    {
+      "antecedents": [
+        "Vanguard"
+      ],
+      "consequents": [
+        "Heaven's Halberd"
+      ],
+      "support": 0.012083333333333333,
+      "confidence": 0.23387096774193547,
+      "lift": 2.3387096774193545,
+      "leverage": 0.0069166666666666664,
+      "conviction": 1.1747368421052633,
+      "score": 1.1255355121675157
+    },
+    {
+      "antecedents": [
+        "Witch Blade"
+      ],
+      "consequents": [
+        "Meteor Hammer"
+      ],
+      "support": 0.010833333333333334,
+      "confidence": 0.23008849557522126,
+      "lift": 2.3202201234476094,
+      "leverage": 0.006164236111111112,
+      "conviction": 1.1700478927203066,
+      "score": 1.1162860539903074
+    },
+    {
+      "antecedents": [
+        "Heart of Tarrasque"
+      ],
+      "consequents": [
+        "Heaven's Halberd"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.23148148148148148,
+      "lift": 2.314814814814815,
+      "leverage": 0.005916666666666666,
+      "conviction": 1.1710843373493978,
+      "score": 1.1145621374386436
+    },
+    {
+      "antecedents": [
+        "Holy Locket"
+      ],
+      "consequents": [
+        "Lotus Orb"
+      ],
+      "support": 0.012083333333333333,
+      "confidence": 0.24786324786324784,
+      "lift": 2.2968022968022965,
+      "leverage": 0.006822395833333333,
+      "conviction": 1.1860653409090909,
+      "score": 1.1141030938374687
+    },
+    {
+      "antecedents": [
+        "Satanic"
+      ],
+      "consequents": [
+        "Maelstrom"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.21739130434782605,
+      "lift": 2.3085802231627546,
+      "leverage": 0.005904513888888888,
+      "conviction": 1.1574537037037038,
+      "score": 1.1064781842731535
+    },
+    {
+      "antecedents": [
+        "Diffusal Blade"
+      ],
+      "consequents": [
+        "Nullifier"
+      ],
+      "support": 0.010416666666666666,
+      "confidence": 0.23364485981308408,
+      "lift": 2.2702334556736914,
+      "leverage": 0.0058282986111111105,
+      "conviction": 1.1705843495934958,
+      "score": 1.0973286085060847
+    },
+    {
+      "antecedents": [
+        "Nullifier"
+      ],
+      "consequents": [
+        "Satanic"
+      ],
+      "support": 0.011666666666666667,
+      "confidence": 0.11336032388663968,
+      "lift": 2.365780672416828,
+      "leverage": 0.006735243055555556,
+      "conviction": 1.0738108828006088,
+      "score": 1.0900347877461174
+    },
+    {
+      "antecedents": [
+        "Manta Style"
+      ],
+      "consequents": [
+        "Bloodthorn"
+      ],
+      "support": 0.01125,
+      "confidence": 0.23478260869565215,
+      "lift": 2.2449333102373115,
+      "leverage": 0.006238715277777777,
+      "conviction": 1.1701467803030303,
+      "score": 1.0876727847339231
+    }
+  ],
+  "_meta": {
+    "iteration": 1,
+    "dataset": "Combined (A+B)",
+    "timestamp": "2026-03-12T13:17:10.646159",
+    "total_transactions": 2400,
+    "n_rules": 1030,
+    "n_itemsets": 543
+  }
+}
